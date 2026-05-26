@@ -1,0 +1,79 @@
+# =========================
+# Global ignores
+# =========================
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Node / frontend
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Backend runtime artifacts
+gateflow-ai-Backend/gateflow-backend/uploads/*
+!gateflow-ai-Backend/gateflow-backend/uploads/.gitkeep
+
+gateflow-ai-Backend/gateflow-backend/logs/*
+!gateflow-ai-Backend/gateflow-backend/logs/.gitkeep
+
+# Databases
+*.db
+*.sqlite3
+
+# RAG / OCR artifacts
+gateflow_db/
+.EasyOCR/
+page_preview.png
+
+# Logs
+*.log
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local test artifacts
+test_chat.json
